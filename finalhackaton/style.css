@@ -1,0 +1,23 @@
+
+
+.hero{
+    position: relative;
+    object-fit: cover;
+    z-index: 1;
+
+}
+
+
+
+
+.whitebox{
+    position: absolute;
+    bottom: -300px;
+    left: 30%;
+    width: 60%;
+    z-index: 5;
+
+
+    background: white;
+    padding: 30px;
+}
